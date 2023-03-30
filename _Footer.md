@@ -1,12 +1,13 @@
 APLIKASI BERBASIS WEBSITE KESEHATAN HEWAN “PET-CARE”
+
 SDGs 03 : KEHIDUPAN SEHAT DAN SEJAHTERA
 
-Ilham Suryo Laksono 1202200137
+• Ilham Suryo Laksono 1202200137
 
-Stevanus Dewangga 1202200076
+• Stevanus Dewangga 1202200076
 
-Rafi Ahmad Khairan 1202200199
+• Rafi Ahmad Khairan 1202200199
 
-Salsabil Syifa Al Maura 1202204007
+• Salsabil Syifa Al Maura 1202204007
 
-Kadek Cahya Mira Widjaya 1202204228
+• Kadek Cahya Mira Widjaya 1202204228
